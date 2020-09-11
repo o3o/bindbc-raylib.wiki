@@ -38,14 +38,14 @@ __dub.sdl__
 versions "RAYLIB_260"
 ```
 
-## Clone
+## Clone raylib
 First of all, clone full raylib repository:
 ```
 $ cd ~/cc
 $ git clone https://github.com/raysan5/raylib.git
 ```
 
-### raylib official version 3.0.0 (April 1)
+## raylib official version 3.0.0 (April 1)
 
 ```
 $ git clone -b v3.0.0 3.0.0
@@ -79,11 +79,13 @@ $ git describe --tags
 3.0.0-70-g72443f8f
 ```
 
-Introduces breaking change:
+then [compile and install](#compile-and-install).
+
+This commint introduces breaking change:
 
 - Added IsWindowFocused(), GetWindowScaleDPI
 - Removed LoadImagePro()
-- Reviewed ImageDrawText*() params order
+- Reviewed ImageDrawText() params order
 
 
 ```
@@ -131,5 +133,3 @@ $ cd raylib/src
 $ make RAYLIB_LIBTYPE=SHARED
 $ sudo make install RAYLIB_LIBTYPE=SHARED
 ```
-
-
