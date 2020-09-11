@@ -46,8 +46,9 @@ $ git clone https://github.com/raysan5/raylib.git
 ```
 
 ## raylib official version 3.0.0 (April 1)
-
+Create new brach:
 ```
+$ cd ~/cc/raylib
 $ git clone -b v3.0.0 3.0.0
 $ git describe --tags
 3.0.0
@@ -58,6 +59,8 @@ Author: Ray <raysan5@gmail.com>
 Date:   Wed Apr 1 11:07:01 2020 +0200
 
 ```
+then [compile and install](#compile-and-install).
+
 To use raylib version 3.0.0 in your D projects:
 
 __dub.json__
@@ -70,9 +73,9 @@ __dub.sdl__
 versions "RAYLIB_300"
 ```
 
-### raylib version 3.0.0-70 (May 2)
-Is based on commit `72443f8f25b1f8ded3b05da17857b7eeb1556b35` (May 2 11:56:24 2020 +0200)
-
+## raylib commit 3.0.0-70 (May 2)
+Is based on commit `72443f8f25b1f8ded3b05da17857b7eeb1556b35` (May 2 11:56:24 2020 +0200).
+Create new brach:
 ```
 $ git checkout -b g72443f8f 72443f8f
 $ git describe --tags
@@ -81,7 +84,7 @@ $ git describe --tags
 
 then [compile and install](#compile-and-install).
 
-This commint introduces breaking change:
+This commit introduces breaking change:
 
 - Added IsWindowFocused(), GetWindowScaleDPI
 - Removed LoadImagePro()
