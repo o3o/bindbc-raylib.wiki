@@ -1,1 +1,3 @@
-Welcome to the bindbc-raylib wiki!
+Welcome to the bindbc-raylib wiki.
+
+
