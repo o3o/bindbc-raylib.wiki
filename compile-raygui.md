@@ -1,5 +1,5 @@
 In order to compile raylib with [raygui](https://github.com/raysan5/raygui) support
-follow [compile raylib](compile-rayli) and then:
+follow [compile raylib](compile-raylib) and then:
 
 1. Clone `raygui`:
 ```
