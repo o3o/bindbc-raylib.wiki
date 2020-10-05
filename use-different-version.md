@@ -6,10 +6,16 @@ Obviously it is necessary clone and compile the raylib correct version.
 ## Convention
 We use different branches for different versions of raylib.
 Branches related to a tagged versions have the same tag name with prefix `v` (eg. `v2.6.0`, `v3.0.0`),
-branches related to development versions have name derived git hash code:
+branches related to development versions have name derived form git hash code with prefix `g`.
+
+For example, in order to checkout development version `72443f8f`:
 
 ```
 $ git checkout -b g72443f8f  72443f8f
+```
+Now we are on branch `g72443f8f`. The D version derives from `git describe`:
+
+```
 $ git describe --tags
 3.0.0-70-g72443f8f
 ```
@@ -49,7 +55,7 @@ $ git clone https://github.com/raysan5/raylib.git
 Create new brach:
 ```
 $ cd ~/cc/raylib
-$ git clone -b v3.0.0 3.0.0
+$ git checkout -b v3.0.0 3.0.0
 $ git describe --tags
 3.0.0
 
