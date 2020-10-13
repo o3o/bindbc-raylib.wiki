@@ -91,9 +91,9 @@ then [compile and install](#compile-and-install).
 
 This commit introduces breaking change:
 
-- Added IsWindowFocused(), GetWindowScaleDPI
-- Removed LoadImagePro()
-- Reviewed ImageDrawText() params order
+- Added `IsWindowFocused`, `GetWindowScaleDPI`
+- Removed `LoadImagePro`
+- Reviewed `ImageDrawText` params order
 
 ```
 @@ -873,7 +871,8 @@
