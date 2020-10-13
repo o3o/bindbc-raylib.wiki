@@ -1,27 +1,31 @@
 `raylib` evolves rapidly and Ramon often releases new untagged versions (development versions).
 
 `bindbc-raylib` can use either stable versions (eg 3.0.0) or development versions.
-Obviously it is necessary clone and compile the raylib correct version.
+Obviously it is necessary clone and compile correct version of raylib.
 
 ## Convention
-We use different branches for different versions of raylib.
+We will use different branches for different versions of raylib.
 Branches related to a tagged versions have the same tag name with prefix `v` (eg. `v2.6.0`, `v3.0.0`),
 branches related to development versions have name derived form git hash code with prefix `g`.
 
-For example, in order to checkout development version `72443f8f`:
+For example, to use the development version `72443f8f`, we create the` g72443f8f` tag:
 
 ```
 $ git checkout -b g72443f8f  72443f8f
 ```
-Now we are on branch `g72443f8f`. The D version derives from `git describe`:
+
+Now we are on branch `g72443f8f`. 
+
+The D version derives from `git describe`, so:
 
 ```
 $ git describe --tags
 3.0.0-70-g72443f8f
 ```
+has D version `RAYLIB_300_70`.
 
+## Set version on dub file
 raylib versions can be configured by adding appropriate `versions` directive in your dub file.
-`bindbc-raylib` defines a D version identifier for each raylib version.
 
 The following table lists each identifier and the raylib versions they enable:
 
@@ -42,13 +46,6 @@ __dub.json__
 __dub.sdl__
 ```
 versions "RAYLIB_260"
-```
-
-## Clone raylib
-First of all, clone full raylib repository:
-```
-$ cd ~/cc
-$ git clone https://github.com/raysan5/raylib.git
 ```
 
 ## raylib official version 3.0.0 (April 1)
@@ -95,7 +92,6 @@ This commit introduces breaking change:
 - Added IsWindowFocused(), GetWindowScaleDPI
 - Removed LoadImagePro()
 - Reviewed ImageDrawText() params order
-
 
 ```
 @@ -873,7 +871,8 @@
