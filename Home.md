@@ -3,7 +3,7 @@ Welcome to the bindbc-raylib wiki.
 ## Getting started
 - [Compile raylib](https://github.com/o3o/bindbc-raylib/wiki/compile-raylib)
 - [Add bindbc-raylib to your project](https://github.com/o3o/bindbc-raylib/wiki/use-different-version)
-- [Load bindbc-raylib]()
+- [Load bindbc-raylib](https://github.com/o3o/bindbc-raylib/wiki/load-bindbc-raylib)
 
 ## Examples
 - [Core](https://github.com/o3o/bindbc-raylib/tree/master/examples/core)
