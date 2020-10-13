@@ -1,3 +1,18 @@
 Welcome to the bindbc-raylib wiki.
 
+## Getting started
+- [Compile raylib](https://github.com/o3o/bindbc-raylib/wiki/compile-raylib)
+- [Add bindbc-raylib to your project](https://github.com/o3o/bindbc-raylib/wiki/use-different-version)
+- [Load bindbc-raylib]()
+
+## Examples
+- [Core](https://github.com/o3o/bindbc-raylib/tree/master/examples/core)
+- [Shape](https://github.com/o3o/bindbc-raylib/tree/master/examples/shape)
+- [Text](https://github.com/o3o/bindbc-raylib/tree/master/examples/text)
+- [Texture](https://github.com/o3o/bindbc-raylib/tree/master/examples/texture)
+- [Raygui](https://github.com/o3o/bindbc-raylib/tree/master/examples/gui)
+
+
+
+
 

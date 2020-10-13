@@ -1,4 +1,5 @@
-# Compile
+# Compile raylib
 * [Compile raylib](compile-raylib)
-* [Compile raylib with rayguy support](compile-raygui)
+* [Compile raylib with raygui support](compile-raygui)
 * [Use different version](use-different-version)
+
