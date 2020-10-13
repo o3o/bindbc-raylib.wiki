@@ -12,7 +12,7 @@ import bindbc.raylib;
 
 void main(string[] args) {
    /*
-      This version attempts to load the SDL shared library using well-known variations
+      This version attempts to load the raylib shared library using well-known variations
       of the library name for the host system.
    */
    RaylibSupport retVal = loadRaylib();
@@ -26,7 +26,7 @@ void main(string[] args) {
         // Raylib shared library failed to load
     } else if(RaylibSupport.badLibrary) {
         // One or more symbols failed to load. The likely cause is that the
-        // shared library is for a lower version than bindbc-sdl was configured
+        // shared library is for a lower version than bindbc-raylib was configured
         // to load (via RAYLIB_260, RAYLIB_300, etc.)
     }
    } else {
