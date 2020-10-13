@@ -48,7 +48,8 @@ __dub.sdl__
 versions "RAYLIB_260"
 ```
 
-## raylib official version 3.0.0 (April 1)
+## Enable support for raylib versions 3.0 (April 1)
+
 Create new brach:
 ```
 $ cd ~/cc/raylib
@@ -76,8 +77,9 @@ __dub.sdl__
 versions "RAYLIB_300"
 ```
 
-## raylib commit 3.0.0-70 (May 2)
-Is based on commit `72443f8f25b1f8ded3b05da17857b7eeb1556b35` (May 2 11:56:24 2020 +0200).
+## Enable support for raylib commit 3.0.0-70 (May 2)
+Based on commit `72443f8f25b1f8ded3b05da17857b7eeb1556b35` (May 2 11:56:24 2020 +0200).
+
 Create new brach:
 ```
 $ git checkout -b g72443f8f 72443f8f
