@@ -29,12 +29,13 @@ raylib versions can be configured by adding appropriate `versions` directive in 
 
 The following table lists each identifier and the raylib versions they enable:
 
-| raylib version     | raylib commit | Version ID |
-| ---                | ---           | ---        |
-| 2.5.0              |               | Default    |
-| 2.6.0              | `117696a8`    | RAYLIB_260 |
-| 3.0.0              | `7ef114d1`    | RAYLIB_300 |
-| 3.0.0-70-g72443f8f | `72443f8f`    | RAYLIB_300_70 |
+| raylib version     | raylib commit | Version ID    |
+| ---                | ---           | ---           |
+| 2.5.0              |               | Default       |
+| 2.6.0              | `117696a8`    | RAYLIB_260    |
+| 3.0.0              | `7ef114d1`    | [RAYLIB_300](https://github.com/o3o/bindbc-raylib/wiki/use-raylib-3.0.0)    |
+| 3.0.0-70-g72443f8f | `72443f8f`    | [RAYLIB_300_70](https://github.com/o3o/bindbc-raylib/wiki/use-raylib-3.0.0_70) |
+
 
 For examples, in order to use raylib version 2.6.0:
 
