@@ -5,6 +5,11 @@ Welcome to the bindbc-raylib wiki.
 - [Add bindbc-raylib to your project](https://github.com/o3o/bindbc-raylib/wiki/use-different-version)
 - [Load bindbc-raylib](https://github.com/o3o/bindbc-raylib/wiki/load-bindbc-raylib)
 
+## Use into D project
+- [Load bindbc-raylib](https://github.com/o3o/bindbc-raylib/wiki/load-bindbc-raylib)
+- [Use raylib 3.0.0](https://github.com/o3o/bindbc-raylib/wiki/use-raylib-3.0.0)
+- [Use raylib 3.0.0-70](https://github.com/o3o/bindbc-raylib/wiki/use-raylib-3.0.0_70)
+
 ## Examples
 - [Core](https://github.com/o3o/bindbc-raylib/tree/master/examples/core)
 - [Shape](https://github.com/o3o/bindbc-raylib/tree/master/examples/shape)
@@ -16,3 +21,5 @@ Welcome to the bindbc-raylib wiki.
 
 
 
+md
+use-raylib-3.0.0.md
