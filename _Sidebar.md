@@ -7,6 +7,7 @@
 - [Load bindbc-raylib](https://github.com/o3o/bindbc-raylib/wiki/load-bindbc-raylib)
 - [Use raylib 3.0.0](https://github.com/o3o/bindbc-raylib/wiki/use-raylib-3.0.0)
 - [Use raylib 3.0.0-70](https://github.com/o3o/bindbc-raylib/wiki/use-raylib-3.0.0_70)
+- [Windows](https://github.com/o3o/bindbc-raylib/wiki/windows)
 
 ## Examples
 - [Core](https://github.com/o3o/bindbc-raylib/tree/master/examples/core)
